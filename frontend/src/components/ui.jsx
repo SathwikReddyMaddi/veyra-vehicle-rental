@@ -100,7 +100,9 @@ export function Picture({ src, alt = "" }) {
       src={src}
       alt={alt}
       onError={(e) => {
-        e.currentTarget.src = "/mark.svg";
+        const img = e.currentTarget;
+        if (img.src.endsWith("/mark.svg")) return;
+        img.src = "/mark.svg";
       }}
     />
   );

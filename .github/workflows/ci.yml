@@ -28,6 +28,8 @@ jobs:
           python manage.py test
 
   frontend:
+    env:
+      VITE_API_URL: /api/v1/
     runs-on: ubuntu-latest
     defaults:
       run:

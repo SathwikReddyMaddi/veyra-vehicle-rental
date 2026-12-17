@@ -14,7 +14,7 @@ import { MotionConfig, motion } from "framer-motion";
 import { Bell, Menu, ArrowUpRight, Heart } from "lucide-react";
 import { client, session, useData, act } from "./lib/api";
 import { Toast, Skeleton, Modal } from "./components/ui";
-import Home from "./features/vehicles/Home";
+const Home = lazy(() => import("./features/vehicles/Home"));
 import "./styles/tokens.css";
 import "./styles/site.css";
 const Account = lazy(() => import("./features/auth/Account")),

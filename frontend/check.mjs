@@ -8,7 +8,7 @@ try {
     if (["error", "warning"].includes(m.type()))
       console.log(m.text().slice(0, 300));
   });
-  await p.goto("http://localhost:5173/");
+  await p.goto(new URL("/", process.env.FRONTEND_URL).href);
   await p.locator(".card").first().waitFor();
   for (const width of [360, 768, 1024, 1440]) {
     await p.setViewportSize({ width, height: 980 });

@@ -10,7 +10,15 @@ export default function Admin({ user }) {
     <section>
       <small>Veyra operations</small>
       <h1>{money(data.revenue)} · Completed volume</h1>
-      <a className="plain" href="http://localhost:8001/admin/">
+      <a
+        className="plain"
+        href={
+          new URL(
+            "/admin/",
+            new URL(import.meta.env.VITE_API_URL, location.origin),
+          ).href
+        }
+      >
         Open Django administration
       </a>
       <div className="grid">
@@ -56,4 +64,3 @@ export default function Admin({ user }) {
     </section>
   );
 }
-

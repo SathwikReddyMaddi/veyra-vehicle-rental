@@ -1,6 +1,6 @@
 import { chromium } from "playwright";
 const browser = await chromium.launch({ channel: "msedge", headless: true });
-const base = "http://localhost:5173/";
+const base = new URL("/", process.env.FRONTEND_URL).href;
 async function login(name, path) {
   const p = await browser.newPage({ viewport: { width: 1440, height: 960 } });
   p.on("pageerror", (e) => console.error(e));
