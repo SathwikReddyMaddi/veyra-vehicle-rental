@@ -2,7 +2,7 @@ import React from "react";
 import { Link, useNavigate, useLocation } from "react-router-dom";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
-import { api, session, client, act, toast } from "../../lib/api";
+import { api, session, client, act, toast, preview } from "../../lib/api";
 import { FAQ } from "../vehicles/Home";
 const pages = {
   about: [
@@ -154,6 +154,19 @@ export default function Account({ path, user, next, content }) {
           </label>
           <button>Change password</button>
         </form>
+      </section>
+    );
+  if (preview)
+    return (
+      <section className="narrow">
+        <h1>Preview mode</h1>
+        <p>
+          Sign-in and vehicle listing are offline while the booking service is
+          being connected.
+        </p>
+        <Link className="btn" to="/vehicles">
+          Explore vehicles
+        </Link>
       </section>
     );
   const title = {

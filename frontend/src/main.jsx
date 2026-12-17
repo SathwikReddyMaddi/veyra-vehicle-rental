@@ -12,7 +12,7 @@ import { HelmetProvider, Helmet } from "react-helmet-async";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { MotionConfig, motion } from "framer-motion";
 import { Bell, Menu, ArrowUpRight, Heart } from "lucide-react";
-import { client, session, useData, act } from "./lib/api";
+import { client, session, useData, act, preview } from "./lib/api";
 import { Toast, Skeleton, Modal } from "./components/ui";
 const Home = lazy(() => import("./features/vehicles/Home"));
 import "./styles/tokens.css";
@@ -122,6 +122,21 @@ function App() {
           </button>
         </div>
       </header>
+      {preview && (
+        <div
+          role="status"
+          style={{
+            background: "var(--green)",
+            color: "white",
+            padding: "9px 5%",
+            textAlign: "center",
+            fontSize: 14,
+          }}
+        >
+          Preview · Browse sample vehicles. Live availability, sign-in and
+          bookings are offline.
+        </div>
+      )}
       {bell && (
         <Modal close={() => show(false)}>
           <h3>Notifications</h3>

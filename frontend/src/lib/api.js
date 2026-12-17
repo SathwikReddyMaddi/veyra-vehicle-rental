@@ -3,6 +3,21 @@ import { QueryClient, useQuery } from "@tanstack/react-query";
 export const client = new QueryClient({
   defaultOptions: { queries: { retry: false, staleTime: 15000 } },
 });
+// The first Vercel deploy reserves a domain before Render is connected.
+export const preview = import.meta.env.VITE_API_URL === "/api/v1/";
+async function previewData(url) {
+  if (url === "me/") return null;
+  const { default: sample } = await import("./preview.json");
+  const path = url.split("?")[0];
+  if (path === "content/") return sample.content;
+  if (path === "vehicles/") return sample.vehicles;
+  if (path.startsWith("vehicles/"))
+    return (
+      sample.vehicles.find((v) => v.id === Number(path.split("/")[1])) ?? null
+    );
+  return null;
+}
+
 export const api = axios.create({
   baseURL: import.meta.env.VITE_API_URL,
   withCredentials: true,
@@ -24,7 +39,13 @@ api.interceptors.request.use((c) => {
   return c;
 });
 api.interceptors.response.use(
-  (r) => r.data,
+  (r) => {
+    if (r.headers["content-type"]?.includes("text/html")) {
+      toast("The booking service is unavailable. Please try again later.");
+      throw new Error("Expected an API response, received HTML.");
+    }
+    return r.data;
+  },
   async (e) => {
     let c = e.config;
     if (e.response?.status === 401 && !c.retry && !c.url.startsWith("auth/")) {
@@ -53,6 +74,7 @@ export const useData = (url, enabled = true, refetchInterval = false) =>
   useQuery({
     queryKey: [url],
     queryFn: async () => {
+      if (preview) return previewData(url);
       if (url === "me/" && !access) {
         if (!localStorage.getItem("veyra-session")) return null;
         try {
@@ -69,6 +91,10 @@ export const useData = (url, enabled = true, refetchInterval = false) =>
   });
 export const money = (x) => "₹" + Number(x).toLocaleString("en-IN");
 export async function act(url, data, msg) {
+  if (preview) {
+    toast("Preview only. Connect the booking service to continue.");
+    return null;
+  }
   try {
     const res = await api.post(url, data);
     client.invalidateQueries({ predicate: (q) => q.queryKey[0] !== "quote" });

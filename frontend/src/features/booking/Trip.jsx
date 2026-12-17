@@ -6,7 +6,7 @@ import {
   useSearchParams,
 } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
-import { useData, api, act, money } from "../../lib/api";
+import { useData, api, act, money, preview } from "../../lib/api";
 import {
   Skeleton,
   Empty,
@@ -59,6 +59,7 @@ export default function Trip({ user, path }) {
     error,
     isFetching,
   } = useQuery({
+    enabled: !preview,
     queryKey: [
       "quote",
       id,
@@ -216,6 +217,7 @@ export default function Trip({ user, path }) {
           {v.instant ? "Instant booking" : "Host approval"}
           <Dates value={d} set={set} busy={v.busy} blocked={v.blocked} />
           <hr />
+          {preview && <p>Quotes are unavailable in preview mode.</p>}{" "}
           {bill && <Bill bill={bill} />}
           {error && (
             <p role="alert">

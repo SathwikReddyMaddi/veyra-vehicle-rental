@@ -1,0 +1,2480 @@
+{
+  "content": [
+    {
+      "id": 1,
+      "kind": "City",
+      "title": "Bengaluru",
+      "body": ""
+    },
+    {
+      "id": 2,
+      "kind": "City",
+      "title": "Mumbai",
+      "body": ""
+    },
+    {
+      "id": 3,
+      "kind": "City",
+      "title": "Delhi",
+      "body": ""
+    },
+    {
+      "id": 4,
+      "kind": "City",
+      "title": "Goa",
+      "body": ""
+    },
+    {
+      "id": 5,
+      "kind": "City",
+      "title": "Hyderabad",
+      "body": ""
+    },
+    {
+      "id": 6,
+      "kind": "City",
+      "title": "Pune",
+      "body": ""
+    },
+    {
+      "id": 7,
+      "kind": "City",
+      "title": "Chennai",
+      "body": ""
+    },
+    {
+      "id": 8,
+      "kind": "City",
+      "title": "Jaipur",
+      "body": ""
+    },
+    {
+      "id": 9,
+      "kind": "Category",
+      "title": "SUV",
+      "body": ""
+    },
+    {
+      "id": 10,
+      "kind": "Category",
+      "title": "Sedan",
+      "body": ""
+    },
+    {
+      "id": 11,
+      "kind": "Category",
+      "title": "Hatchback",
+      "body": ""
+    },
+    {
+      "id": 12,
+      "kind": "Category",
+      "title": "Luxury",
+      "body": ""
+    },
+    {
+      "id": 13,
+      "kind": "Category",
+      "title": "Sports",
+      "body": ""
+    },
+    {
+      "id": 14,
+      "kind": "Category",
+      "title": "Scooter",
+      "body": ""
+    },
+    {
+      "id": 15,
+      "kind": "Category",
+      "title": "Cruiser",
+      "body": ""
+    },
+    {
+      "id": 16,
+      "kind": "Category",
+      "title": "Adventure",
+      "body": ""
+    },
+    {
+      "id": 17,
+      "kind": "Category",
+      "title": "Electric",
+      "body": ""
+    },
+    {
+      "id": 18,
+      "kind": "Banner",
+      "title": "A better way to get away",
+      "body": ""
+    },
+    {
+      "id": 19,
+      "kind": "FAQ",
+      "title": "What do I need to drive?",
+      "body": "Add a valid driving licence in your profile. Our team checks it before your first reservation."
+    },
+    {
+      "id": 20,
+      "kind": "FAQ",
+      "title": "Can my host deliver?",
+      "body": "Look for delivery in the filters. Doorstep delivery costs ₹500 per booking."
+    },
+    {
+      "id": 21,
+      "kind": "FAQ",
+      "title": "When do I get my deposit back?",
+      "body": "The refundable deposit is released at trip completion."
+    },
+    {
+      "id": 22,
+      "kind": "Brand",
+      "title": "BMW",
+      "body": ""
+    },
+    {
+      "id": 23,
+      "kind": "Brand",
+      "title": "Royal Enfield",
+      "body": ""
+    },
+    {
+      "id": 24,
+      "kind": "Brand",
+      "title": "Mahindra",
+      "body": ""
+    },
+    {
+      "id": 25,
+      "kind": "Brand",
+      "title": "Toyota",
+      "body": ""
+    },
+    {
+      "id": 26,
+      "kind": "Brand",
+      "title": "Suzuki",
+      "body": ""
+    },
+    {
+      "id": 27,
+      "kind": "Brand",
+      "title": "KTM",
+      "body": ""
+    },
+    {
+      "id": 28,
+      "kind": "Brand",
+      "title": "Honda",
+      "body": ""
+    },
+    {
+      "id": 29,
+      "kind": "Brand",
+      "title": "Porsche",
+      "body": ""
+    }
+  ],
+  "vehicles": [
+    {
+      "id": 1,
+      "owner": 2,
+      "host": "Arjun",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "BMW",
+      "model": "3 Series",
+      "city": "Bengaluru",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "category": "Luxury",
+      "year": 2022,
+      "seats": 5,
+      "daily": 7500,
+      "hourly": 937,
+      "weekly": 45000,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "1998 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/BMW_3_Series.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Ready ten minutes early and spotless inside.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Tara"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "owner": 3,
+      "host": "Meera",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Bike",
+      "brand": "Royal Enfield",
+      "model": "Classic 350",
+      "city": "Mumbai",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "category": "Cruiser",
+      "year": 2023,
+      "seats": 2,
+      "daily": 1250,
+      "hourly": 156,
+      "weekly": 7500,
+      "deposit": 1500,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Helmet, Phone mount",
+        "mileage": "30 km/l",
+        "engine": "349 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Royal_Enfield_Classic.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "The host walked me through everything before the ride.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Vikram"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "owner": 4,
+      "host": "Karan",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "Mahindra",
+      "model": "Thar",
+      "city": "Delhi",
+      "fuel": "Diesel",
+      "transmission": "Manual",
+      "category": "SUV",
+      "year": 2024,
+      "seats": 4,
+      "daily": 4200,
+      "hourly": 525,
+      "weekly": 25200,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": false,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "2184 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Mahindra_Thar.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Smooth handover and an easy return.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Anika"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "owner": 5,
+      "host": "Neha",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "Toyota",
+      "model": "Fortuner",
+      "city": "Goa",
+      "fuel": "Diesel",
+      "transmission": "Automatic",
+      "category": "SUV",
+      "year": 2025,
+      "seats": 7,
+      "daily": 5600,
+      "hourly": 700,
+      "weekly": 33600,
+      "deposit": 5000,
+      "instant": false,
+      "delivery": true,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "2755 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Toyota_Fortuner.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Ready ten minutes early and spotless inside.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Tara"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "owner": 6,
+      "host": "Kabir",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Bike",
+      "brand": "Royal Enfield",
+      "model": "Himalayan",
+      "city": "Hyderabad",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "category": "Adventure",
+      "year": 2022,
+      "seats": 2,
+      "daily": 1600,
+      "hourly": 200,
+      "weekly": 9600,
+      "deposit": 1500,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Helmet, Phone mount",
+        "mileage": "30 km/l",
+        "engine": "411 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Royal_Enfield_Himalayan.webp"
+      ],
+      "rating": 4.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 4,
+          "comment": "The host walked me through everything before the ride.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Vikram"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "owner": 7,
+      "host": "Aditi",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "Suzuki",
+      "model": "Swift",
+      "city": "Pune",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "category": "Hatchback",
+      "year": 2023,
+      "seats": 5,
+      "daily": 1800,
+      "hourly": 225,
+      "weekly": 10800,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": false,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "1197 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Suzuki_Swift.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Smooth handover and an easy return.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Anika"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "owner": 2,
+      "host": "Arjun",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Bike",
+      "brand": "KTM",
+      "model": "Duke 390",
+      "city": "Chennai",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "category": "Sports",
+      "year": 2024,
+      "seats": 2,
+      "daily": 1400,
+      "hourly": 175,
+      "weekly": 8400,
+      "deposit": 1500,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Helmet, Phone mount",
+        "mileage": "30 km/l",
+        "engine": "373 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/KTM_390_series.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Ready ten minutes early and spotless inside.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Tara"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "owner": 3,
+      "host": "Meera",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Bike",
+      "brand": "Honda",
+      "model": "Activa",
+      "city": "Jaipur",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "category": "Scooter",
+      "year": 2025,
+      "seats": 2,
+      "daily": 550,
+      "hourly": 68,
+      "weekly": 3300,
+      "deposit": 1500,
+      "instant": false,
+      "delivery": true,
+      "details": {
+        "features": "Helmet, Phone mount",
+        "mileage": "30 km/l",
+        "engine": "110 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Honda_Activa.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "The host walked me through everything before the ride.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Vikram"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "owner": 4,
+      "host": "Karan",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "Porsche",
+      "model": "911",
+      "city": "Bengaluru",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "category": "Sports",
+      "year": 2022,
+      "seats": 4,
+      "daily": 18500,
+      "hourly": 2312,
+      "weekly": 111000,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": false,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "2981 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/hero.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Smooth handover and an easy return.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Anika"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "owner": 5,
+      "host": "Neha",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "BMW",
+      "model": "3 Series",
+      "city": "Mumbai",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "category": "Sedan",
+      "year": 2023,
+      "seats": 5,
+      "daily": 6900,
+      "hourly": 862,
+      "weekly": 41400,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "1998 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/BMW_3_Series.webp"
+      ],
+      "rating": 4.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 4,
+          "comment": "Ready ten minutes early and spotless inside.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Tara"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "owner": 6,
+      "host": "Kabir",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "BMW",
+      "model": "3 Series",
+      "city": "Goa",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "category": "Luxury",
+      "year": 2024,
+      "seats": 5,
+      "daily": 7500,
+      "hourly": 937,
+      "weekly": 45000,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "1998 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/BMW_3_Series.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "The host walked me through everything before the ride.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Vikram"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "owner": 7,
+      "host": "Aditi",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Bike",
+      "brand": "Royal Enfield",
+      "model": "Classic 350",
+      "city": "Hyderabad",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "category": "Cruiser",
+      "year": 2025,
+      "seats": 2,
+      "daily": 1250,
+      "hourly": 156,
+      "weekly": 7500,
+      "deposit": 1500,
+      "instant": false,
+      "delivery": false,
+      "details": {
+        "features": "Helmet, Phone mount",
+        "mileage": "30 km/l",
+        "engine": "349 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Royal_Enfield_Classic.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Smooth handover and an easy return.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Anika"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "owner": 2,
+      "host": "Arjun",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "Mahindra",
+      "model": "Thar",
+      "city": "Pune",
+      "fuel": "Diesel",
+      "transmission": "Manual",
+      "category": "SUV",
+      "year": 2022,
+      "seats": 4,
+      "daily": 4200,
+      "hourly": 525,
+      "weekly": 25200,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "2184 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Mahindra_Thar.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Ready ten minutes early and spotless inside.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Tara"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "owner": 3,
+      "host": "Meera",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "Toyota",
+      "model": "Fortuner",
+      "city": "Chennai",
+      "fuel": "Diesel",
+      "transmission": "Automatic",
+      "category": "SUV",
+      "year": 2023,
+      "seats": 7,
+      "daily": 5600,
+      "hourly": 700,
+      "weekly": 33600,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "2755 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Toyota_Fortuner.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "The host walked me through everything before the ride.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Vikram"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "owner": 4,
+      "host": "Karan",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Bike",
+      "brand": "Royal Enfield",
+      "model": "Himalayan",
+      "city": "Jaipur",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "category": "Adventure",
+      "year": 2024,
+      "seats": 2,
+      "daily": 1600,
+      "hourly": 200,
+      "weekly": 9600,
+      "deposit": 1500,
+      "instant": true,
+      "delivery": false,
+      "details": {
+        "features": "Helmet, Phone mount",
+        "mileage": "30 km/l",
+        "engine": "411 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Royal_Enfield_Himalayan.webp"
+      ],
+      "rating": 4.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 4,
+          "comment": "Smooth handover and an easy return.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Anika"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "owner": 5,
+      "host": "Neha",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "Suzuki",
+      "model": "Swift",
+      "city": "Bengaluru",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "category": "Hatchback",
+      "year": 2025,
+      "seats": 5,
+      "daily": 1800,
+      "hourly": 225,
+      "weekly": 10800,
+      "deposit": 5000,
+      "instant": false,
+      "delivery": true,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "1197 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Suzuki_Swift.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Ready ten minutes early and spotless inside.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Tara"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "owner": 6,
+      "host": "Kabir",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Bike",
+      "brand": "KTM",
+      "model": "Duke 390",
+      "city": "Mumbai",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "category": "Sports",
+      "year": 2022,
+      "seats": 2,
+      "daily": 1400,
+      "hourly": 175,
+      "weekly": 8400,
+      "deposit": 1500,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Helmet, Phone mount",
+        "mileage": "30 km/l",
+        "engine": "373 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/KTM_390_series.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "The host walked me through everything before the ride.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Vikram"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "owner": 7,
+      "host": "Aditi",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Bike",
+      "brand": "Honda",
+      "model": "Activa",
+      "city": "Delhi",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "category": "Scooter",
+      "year": 2023,
+      "seats": 2,
+      "daily": 550,
+      "hourly": 68,
+      "weekly": 3300,
+      "deposit": 1500,
+      "instant": true,
+      "delivery": false,
+      "details": {
+        "features": "Helmet, Phone mount",
+        "mileage": "30 km/l",
+        "engine": "110 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Honda_Activa.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Smooth handover and an easy return.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Anika"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "owner": 2,
+      "host": "Arjun",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "Porsche",
+      "model": "911",
+      "city": "Goa",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "category": "Sports",
+      "year": 2024,
+      "seats": 4,
+      "daily": 18500,
+      "hourly": 2312,
+      "weekly": 111000,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "2981 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/hero.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Ready ten minutes early and spotless inside.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Tara"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "owner": 3,
+      "host": "Meera",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "BMW",
+      "model": "3 Series",
+      "city": "Hyderabad",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "category": "Sedan",
+      "year": 2025,
+      "seats": 5,
+      "daily": 6900,
+      "hourly": 862,
+      "weekly": 41400,
+      "deposit": 5000,
+      "instant": false,
+      "delivery": true,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "1998 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/BMW_3_Series.webp"
+      ],
+      "rating": 4.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 4,
+          "comment": "The host walked me through everything before the ride.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Vikram"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "owner": 4,
+      "host": "Karan",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "BMW",
+      "model": "3 Series",
+      "city": "Chennai",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "category": "Luxury",
+      "year": 2022,
+      "seats": 5,
+      "daily": 7500,
+      "hourly": 937,
+      "weekly": 45000,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": false,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "1998 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/BMW_3_Series.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Smooth handover and an easy return.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Anika"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "owner": 5,
+      "host": "Neha",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Bike",
+      "brand": "Royal Enfield",
+      "model": "Classic 350",
+      "city": "Jaipur",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "category": "Cruiser",
+      "year": 2023,
+      "seats": 2,
+      "daily": 1250,
+      "hourly": 156,
+      "weekly": 7500,
+      "deposit": 1500,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Helmet, Phone mount",
+        "mileage": "30 km/l",
+        "engine": "349 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Royal_Enfield_Classic.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Ready ten minutes early and spotless inside.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Tara"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "owner": 6,
+      "host": "Kabir",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "Mahindra",
+      "model": "Thar",
+      "city": "Bengaluru",
+      "fuel": "Diesel",
+      "transmission": "Manual",
+      "category": "SUV",
+      "year": 2024,
+      "seats": 4,
+      "daily": 4200,
+      "hourly": 525,
+      "weekly": 25200,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "2184 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Mahindra_Thar.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "The host walked me through everything before the ride.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Vikram"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "owner": 7,
+      "host": "Aditi",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "Toyota",
+      "model": "Fortuner",
+      "city": "Mumbai",
+      "fuel": "Diesel",
+      "transmission": "Automatic",
+      "category": "SUV",
+      "year": 2025,
+      "seats": 7,
+      "daily": 5600,
+      "hourly": 700,
+      "weekly": 33600,
+      "deposit": 5000,
+      "instant": false,
+      "delivery": false,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "2755 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Toyota_Fortuner.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Smooth handover and an easy return.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Anika"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "owner": 2,
+      "host": "Arjun",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Bike",
+      "brand": "Royal Enfield",
+      "model": "Himalayan",
+      "city": "Delhi",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "category": "Adventure",
+      "year": 2022,
+      "seats": 2,
+      "daily": 1600,
+      "hourly": 200,
+      "weekly": 9600,
+      "deposit": 1500,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Helmet, Phone mount",
+        "mileage": "30 km/l",
+        "engine": "411 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Royal_Enfield_Himalayan.webp"
+      ],
+      "rating": 4.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 4,
+          "comment": "Ready ten minutes early and spotless inside.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Tara"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "owner": 3,
+      "host": "Meera",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "Suzuki",
+      "model": "Swift",
+      "city": "Goa",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "category": "Hatchback",
+      "year": 2023,
+      "seats": 5,
+      "daily": 1800,
+      "hourly": 225,
+      "weekly": 10800,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "1197 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Suzuki_Swift.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "The host walked me through everything before the ride.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Vikram"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "owner": 4,
+      "host": "Karan",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Bike",
+      "brand": "KTM",
+      "model": "Duke 390",
+      "city": "Hyderabad",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "category": "Sports",
+      "year": 2024,
+      "seats": 2,
+      "daily": 1400,
+      "hourly": 175,
+      "weekly": 8400,
+      "deposit": 1500,
+      "instant": true,
+      "delivery": false,
+      "details": {
+        "features": "Helmet, Phone mount",
+        "mileage": "30 km/l",
+        "engine": "373 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/KTM_390_series.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Smooth handover and an easy return.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Anika"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "owner": 5,
+      "host": "Neha",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Bike",
+      "brand": "Honda",
+      "model": "Activa",
+      "city": "Pune",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "category": "Scooter",
+      "year": 2025,
+      "seats": 2,
+      "daily": 550,
+      "hourly": 68,
+      "weekly": 3300,
+      "deposit": 1500,
+      "instant": false,
+      "delivery": true,
+      "details": {
+        "features": "Helmet, Phone mount",
+        "mileage": "30 km/l",
+        "engine": "110 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Honda_Activa.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Ready ten minutes early and spotless inside.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Tara"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "owner": 6,
+      "host": "Kabir",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "Porsche",
+      "model": "911",
+      "city": "Chennai",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "category": "Sports",
+      "year": 2022,
+      "seats": 4,
+      "daily": 18500,
+      "hourly": 2312,
+      "weekly": 111000,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "2981 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/hero.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "The host walked me through everything before the ride.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Vikram"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "owner": 7,
+      "host": "Aditi",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "BMW",
+      "model": "3 Series",
+      "city": "Jaipur",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "category": "Sedan",
+      "year": 2023,
+      "seats": 5,
+      "daily": 6900,
+      "hourly": 862,
+      "weekly": 41400,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": false,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "1998 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/BMW_3_Series.webp"
+      ],
+      "rating": 4.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 4,
+          "comment": "Smooth handover and an easy return.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Anika"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "owner": 2,
+      "host": "Arjun",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "BMW",
+      "model": "3 Series",
+      "city": "Mumbai",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "category": "Luxury",
+      "year": 2024,
+      "seats": 5,
+      "daily": 7500,
+      "hourly": 937,
+      "weekly": 45000,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "1998 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/BMW_3_Series.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Ready ten minutes early and spotless inside.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Tara"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "owner": 3,
+      "host": "Meera",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Bike",
+      "brand": "Royal Enfield",
+      "model": "Classic 350",
+      "city": "Delhi",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "category": "Cruiser",
+      "year": 2025,
+      "seats": 2,
+      "daily": 1250,
+      "hourly": 156,
+      "weekly": 7500,
+      "deposit": 1500,
+      "instant": false,
+      "delivery": true,
+      "details": {
+        "features": "Helmet, Phone mount",
+        "mileage": "30 km/l",
+        "engine": "349 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Royal_Enfield_Classic.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "The host walked me through everything before the ride.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Vikram"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "owner": 4,
+      "host": "Karan",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "Mahindra",
+      "model": "Thar",
+      "city": "Goa",
+      "fuel": "Diesel",
+      "transmission": "Manual",
+      "category": "SUV",
+      "year": 2022,
+      "seats": 4,
+      "daily": 4200,
+      "hourly": 525,
+      "weekly": 25200,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": false,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "2184 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Mahindra_Thar.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Smooth handover and an easy return.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Anika"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "owner": 5,
+      "host": "Neha",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "Toyota",
+      "model": "Fortuner",
+      "city": "Hyderabad",
+      "fuel": "Diesel",
+      "transmission": "Automatic",
+      "category": "SUV",
+      "year": 2023,
+      "seats": 7,
+      "daily": 5600,
+      "hourly": 700,
+      "weekly": 33600,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "2755 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Toyota_Fortuner.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Ready ten minutes early and spotless inside.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Tara"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "owner": 6,
+      "host": "Kabir",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Bike",
+      "brand": "Royal Enfield",
+      "model": "Himalayan",
+      "city": "Pune",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "category": "Adventure",
+      "year": 2024,
+      "seats": 2,
+      "daily": 1600,
+      "hourly": 200,
+      "weekly": 9600,
+      "deposit": 1500,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Helmet, Phone mount",
+        "mileage": "30 km/l",
+        "engine": "411 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Royal_Enfield_Himalayan.webp"
+      ],
+      "rating": 4.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 4,
+          "comment": "The host walked me through everything before the ride.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Vikram"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "owner": 7,
+      "host": "Aditi",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "Suzuki",
+      "model": "Swift",
+      "city": "Chennai",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "category": "Hatchback",
+      "year": 2025,
+      "seats": 5,
+      "daily": 1800,
+      "hourly": 225,
+      "weekly": 10800,
+      "deposit": 5000,
+      "instant": false,
+      "delivery": false,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "1197 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Suzuki_Swift.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Smooth handover and an easy return.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Anika"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "owner": 2,
+      "host": "Arjun",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Bike",
+      "brand": "KTM",
+      "model": "Duke 390",
+      "city": "Jaipur",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "category": "Sports",
+      "year": 2022,
+      "seats": 2,
+      "daily": 1400,
+      "hourly": 175,
+      "weekly": 8400,
+      "deposit": 1500,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Helmet, Phone mount",
+        "mileage": "30 km/l",
+        "engine": "373 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/KTM_390_series.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Ready ten minutes early and spotless inside.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Tara"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "owner": 3,
+      "host": "Meera",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Bike",
+      "brand": "Honda",
+      "model": "Activa",
+      "city": "Bengaluru",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "category": "Scooter",
+      "year": 2023,
+      "seats": 2,
+      "daily": 550,
+      "hourly": 68,
+      "weekly": 3300,
+      "deposit": 1500,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Helmet, Phone mount",
+        "mileage": "30 km/l",
+        "engine": "110 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Honda_Activa.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "The host walked me through everything before the ride.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Vikram"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "owner": 4,
+      "host": "Karan",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "Porsche",
+      "model": "911",
+      "city": "Mumbai",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "category": "Sports",
+      "year": 2024,
+      "seats": 4,
+      "daily": 18500,
+      "hourly": 2312,
+      "weekly": 111000,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": false,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "2981 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/hero.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Smooth handover and an easy return.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Anika"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "owner": 5,
+      "host": "Neha",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "BMW",
+      "model": "3 Series",
+      "city": "Delhi",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "category": "Sedan",
+      "year": 2025,
+      "seats": 5,
+      "daily": 6900,
+      "hourly": 862,
+      "weekly": 41400,
+      "deposit": 5000,
+      "instant": false,
+      "delivery": true,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "1998 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/BMW_3_Series.webp"
+      ],
+      "rating": 4.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 4,
+          "comment": "Ready ten minutes early and spotless inside.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Tara"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "owner": 6,
+      "host": "Kabir",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "BMW",
+      "model": "3 Series",
+      "city": "Hyderabad",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "category": "Luxury",
+      "year": 2022,
+      "seats": 5,
+      "daily": 7500,
+      "hourly": 937,
+      "weekly": 45000,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "1998 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/BMW_3_Series.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "The host walked me through everything before the ride.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Vikram"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "owner": 7,
+      "host": "Aditi",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Bike",
+      "brand": "Royal Enfield",
+      "model": "Classic 350",
+      "city": "Pune",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "category": "Cruiser",
+      "year": 2023,
+      "seats": 2,
+      "daily": 1250,
+      "hourly": 156,
+      "weekly": 7500,
+      "deposit": 1500,
+      "instant": true,
+      "delivery": false,
+      "details": {
+        "features": "Helmet, Phone mount",
+        "mileage": "30 km/l",
+        "engine": "349 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Royal_Enfield_Classic.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Smooth handover and an easy return.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Anika"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "owner": 2,
+      "host": "Arjun",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "Mahindra",
+      "model": "Thar",
+      "city": "Chennai",
+      "fuel": "Diesel",
+      "transmission": "Manual",
+      "category": "SUV",
+      "year": 2024,
+      "seats": 4,
+      "daily": 4200,
+      "hourly": 525,
+      "weekly": 25200,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "2184 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Mahindra_Thar.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Ready ten minutes early and spotless inside.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Tara"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "owner": 3,
+      "host": "Meera",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "Toyota",
+      "model": "Fortuner",
+      "city": "Jaipur",
+      "fuel": "Diesel",
+      "transmission": "Automatic",
+      "category": "SUV",
+      "year": 2025,
+      "seats": 7,
+      "daily": 5600,
+      "hourly": 700,
+      "weekly": 33600,
+      "deposit": 5000,
+      "instant": false,
+      "delivery": true,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "2755 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Toyota_Fortuner.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "The host walked me through everything before the ride.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Vikram"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "owner": 4,
+      "host": "Karan",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Bike",
+      "brand": "Royal Enfield",
+      "model": "Himalayan",
+      "city": "Bengaluru",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "category": "Adventure",
+      "year": 2022,
+      "seats": 2,
+      "daily": 1600,
+      "hourly": 200,
+      "weekly": 9600,
+      "deposit": 1500,
+      "instant": true,
+      "delivery": false,
+      "details": {
+        "features": "Helmet, Phone mount",
+        "mileage": "30 km/l",
+        "engine": "411 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Royal_Enfield_Himalayan.webp"
+      ],
+      "rating": 4.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 4,
+          "comment": "Smooth handover and an easy return.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Anika"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "owner": 5,
+      "host": "Neha",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "Suzuki",
+      "model": "Swift",
+      "city": "Mumbai",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "category": "Hatchback",
+      "year": 2023,
+      "seats": 5,
+      "daily": 1800,
+      "hourly": 225,
+      "weekly": 10800,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "1197 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Suzuki_Swift.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Ready ten minutes early and spotless inside.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Tara"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "owner": 6,
+      "host": "Kabir",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Bike",
+      "brand": "KTM",
+      "model": "Duke 390",
+      "city": "Delhi",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "category": "Sports",
+      "year": 2024,
+      "seats": 2,
+      "daily": 1400,
+      "hourly": 175,
+      "weekly": 8400,
+      "deposit": 1500,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Helmet, Phone mount",
+        "mileage": "30 km/l",
+        "engine": "373 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/KTM_390_series.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "The host walked me through everything before the ride.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Vikram"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "owner": 7,
+      "host": "Aditi",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Bike",
+      "brand": "Honda",
+      "model": "Activa",
+      "city": "Goa",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "category": "Scooter",
+      "year": 2025,
+      "seats": 2,
+      "daily": 550,
+      "hourly": 68,
+      "weekly": 3300,
+      "deposit": 1500,
+      "instant": false,
+      "delivery": false,
+      "details": {
+        "features": "Helmet, Phone mount",
+        "mileage": "30 km/l",
+        "engine": "110 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/Honda_Activa.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Smooth handover and an easy return.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Anika"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "owner": 2,
+      "host": "Arjun",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "Porsche",
+      "model": "911",
+      "city": "Hyderabad",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "category": "Sports",
+      "year": 2022,
+      "seats": 4,
+      "daily": 18500,
+      "hourly": 2312,
+      "weekly": 111000,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "2981 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/hero.webp"
+      ],
+      "rating": 5.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 5,
+          "comment": "Ready ten minutes early and spotless inside.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Tara"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "owner": 3,
+      "host": "Meera",
+      "status": "Approved",
+      "reason": "",
+      "kind": "Car",
+      "brand": "BMW",
+      "model": "3 Series",
+      "city": "Pune",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "category": "Sedan",
+      "year": 2023,
+      "seats": 5,
+      "daily": 6900,
+      "hourly": 862,
+      "weekly": 41400,
+      "deposit": 5000,
+      "instant": true,
+      "delivery": true,
+      "details": {
+        "features": "Air conditioning, Bluetooth, USB charging",
+        "mileage": "14 km/l",
+        "engine": "1998 cc",
+        "location": "City centre",
+        "limit": 250,
+        "extra": 12
+      },
+      "blocked": [],
+      "images": [
+        "/BMW_3_Series.webp"
+      ],
+      "rating": 4.0,
+      "popularity": 1,
+      "busy": [],
+      "reviews": [
+        {
+          "stars": 4,
+          "comment": "The host walked me through everything before the ride.",
+          "reply": "",
+          "owner_rating": 5,
+          "booking__renter__first_name": "Vikram"
+        }
+      ]
+    }
+  ]
+}
