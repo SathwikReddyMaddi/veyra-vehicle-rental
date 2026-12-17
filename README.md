@@ -6,7 +6,7 @@ Rent a car or bike from a local host across eight Indian cities. Follow a reserv
 
 ## Live Demo
 
-Public website and Swagger links are pending deployment verification. The first request after idle time can take 30–60 seconds.
+[Open the Veyra website](https://veyra-vehicle-rental-19hn.vercel.app) · Browse the sample fleet in preview mode. Sign-in, booking and Swagger await the backend deployment. The first request after idle time can take 30–60 seconds.
 
 | Role | Demo login |
 | --- | --- |
