@@ -4,7 +4,16 @@ Rent a car or bike from a local host across eight Indian cities. Follow a reserv
 
 ![Django](https://img.shields.io/badge/Django-5.2-174536) ![DRF](https://img.shields.io/badge/Django_REST_Framework-3.16-982626) ![React](https://img.shields.io/badge/React-18-175974) ![Vite](https://img.shields.io/badge/Vite-6-514392) ![SQL](https://img.shields.io/badge/SQL-SQLite_·_MySQL_·_PostgreSQL-38536a)
 
-**Live demo** · [Frontend](#deployment-notes) (deployment pending) · [API / Swagger](#deployment-notes) (deployment pending)
+## Live Demo
+
+Public website and Swagger links are pending deployment verification. The first request after idle time can take 30–60 seconds.
+
+| Role | Demo login |
+| --- | --- |
+| Customer | rider1@veyra.test |
+| Owner | owner1@veyra.test |
+
+Use the separately shared demo password. See the [deployment guide](docs/deployment.md) for setup.
 
 ![Veyra desktop home with location and date search](docs/home.png)
 
@@ -38,11 +47,12 @@ In another terminal from the root, start the web client.
 
 ```powershell
 cd frontend
+Copy-Item .env.example .env
 npm ci
 npm run dev
 ```
 
-Open [Veyra](http://localhost:5173). Keep port 5173 free. Vite forwards /api and /media to Django. No frontend env file is needed with this proxy. The seed command is disabled when DEBUG is false.
+Open [Veyra](http://localhost:5173). Keep port 5173 free. VITE_API_URL points to Django and the development proxy serves local uploads. The staff demo account below exists only in local development.
 
 Find the generated demo password in `backend/.env`. It applies to all accounts seeded on the first run. Keep it local.
 
@@ -123,13 +133,16 @@ Backend apps separate accounts, listings, bookings, payments, notifications, rev
 
 ## Checks
 
-Run `python manage.py test` from backend with the venv active. From frontend run `npm ci`, `npm run lint` and `npm run build`. For browser tests, start both servers, install Edge and set `$env:DEMO_PASSWORD = (Get-Content ../backend/.env | Where-Object { $_ -like "DEMO_PASSWORD=*" }) -replace "^DEMO_PASSWORD=",""` in PowerShell. Run `node check.mjs`. Use node host-check.mjs for the wizard and approval test. The renter check creates a demo trip and cancels it, and saves four viewport captures at the root.
+Run `python manage.py test` from backend with the venv active. From frontend run `npm ci`, `npm run lint` and `npm run build`. For browser tests, start both servers, install Edge, set `$env:FRONTEND_URL` to the local frontend origin and set `$env:DEMO_PASSWORD = (Get-Content ../backend/.env | Where-Object { $_ -like "DEMO_PASSWORD=*" }) -replace "^DEMO_PASSWORD=",""` in PowerShell. Run `node check.mjs`. Use node host-check.mjs for the wizard and approval test. The renter check creates a demo trip and cancels it, and saves four viewport captures at the root.
 
-## Deployment notes
+## Deployment
 
-Deploy backend/ on Render or Railway. Install requirements plus psycopg[binary] for PostgreSQL or mysqlclient for MySQL. Set DEBUG=False, a random SECRET_KEY, ALLOWED_HOSTS (comma-separated), SITE (exact HTTPS frontend origin without trailing slash), DB_ENGINE=postgresql or mysql, DB_NAME, DB_USER, DB_PASSWORD, DB_HOST, DB_PORT and COMMISSION. Configure EMAIL_BACKEND and provider settings for production. Run migrate and collectstatic --noinput, then gunicorn core.wsgi:application. WhiteNoise serves static assets. Mount persistent MEDIA_ROOT storage, serve only /media/photos/ publicly and keep /media/private/ behind staff authentication. Restrict file types and sizes at ingress. Enable HTTPS and secure proxy headers at the trusted edge.
+Follow the [Render, Cloudinary and Vercel deployment guide](docs/deployment.md) for dashboard steps, verification and optional monitoring. The Blueprint configures PostgreSQL, Gunicorn, WhiteNoise, migrations and one-time seed data. Vercel serves the SPA with deep-link rewrites.
 
-Build frontend/ on Vercel or Netlify using npm ci and npm run build, output dist. Serve /api and /media via same-origin reverse proxy before the SPA fallback to index.html. VITE_API_URL defaults to /api/v1/. Use same-site HTTPS for refresh cookies. Configure the admin link for your backend domain. Leave DEMO_PASSWORD unset in production. Never publish seeded credentials or real personal data. This portfolio requires deployment-specific security, licensing and payment review before public use.
+- Django uses SECRET_KEY, DEBUG, DATABASE_URL, ALLOWED_HOSTS, FRONTEND_URL, CORS_ALLOWED_ORIGINS and CSRF_TRUSTED_ORIGINS.
+- Storage uses USE_CLOUDINARY, CLOUDINARY_CLOUD_NAME, CLOUDINARY_API_KEY and CLOUDINARY_API_SECRET.
+- Bootstrap uses SEED_DEMO, DEMO_PASSWORD, DJANGO_SUPERUSER_EMAIL and DJANGO_SUPERUSER_PASSWORD.
+- The frontend reads VITE_API_URL. Never use VITE-prefixed variables for secrets.
 
 ## Screenshots
 
