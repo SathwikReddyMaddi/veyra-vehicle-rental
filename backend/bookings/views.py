@@ -1,3 +1,4 @@
+from drf_spectacular.utils import extend_schema, OpenApiTypes
 from io import BytesIO
 
 import qrcode
@@ -24,6 +25,7 @@ from .models import Booking
 from .pricing import dates, quote
 
 
+@extend_schema(request=OpenApiTypes.OBJECT, responses=OpenApiTypes.OBJECT)
 @api_view(["POST"])
 @permission_classes([AllowAny])
 def estimate(r, pk):
@@ -60,6 +62,7 @@ def summary(b):
     )
 
 
+@extend_schema(request=OpenApiTypes.OBJECT, responses=OpenApiTypes.OBJECT)
 @api_view(["GET", "POST"])
 @transaction.atomic
 def trips(r):
@@ -109,6 +112,15 @@ def trips(r):
     return Response({"id": trip.id}, status=201)
 
 
+@extend_schema(
+    methods=["GET"], operation_id="booking_invoice", responses=OpenApiTypes.BINARY
+)
+@extend_schema(
+    methods=["POST"],
+    operation_id="booking_action",
+    request=OpenApiTypes.OBJECT,
+    responses=OpenApiTypes.OBJECT,
+)
 @api_view(["GET", "POST"])
 @transaction.atomic
 def event(r, pk, action):

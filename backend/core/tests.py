@@ -13,8 +13,9 @@ from vehicles.models import Vehicle
 
 @override_settings(
     DEBUG=True,
+    SECURE_SSL_REDIRECT=False,
     DEMO_PASSWORD=token_urlsafe(24),
-    PASSWORD_HASHERS=["django.contrib.auth.hashers.MD5PasswordHasher"]
+    PASSWORD_HASHERS=["django.contrib.auth.hashers.MD5PasswordHasher"],
 )
 class Journey(TestCase):
     @classmethod

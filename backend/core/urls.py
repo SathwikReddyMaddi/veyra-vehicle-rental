@@ -1,4 +1,9 @@
+from drf_spectacular.utils import extend_schema, OpenApiTypes
+import re
 from django.conf import settings
+from django.core.files.storage import default_storage
+from django.db import connection, DatabaseError
+from django.http import JsonResponse, Http404, HttpResponseRedirect
 from django.conf.urls.static import static
 from django.contrib import admin
 from django.contrib.admin.views.decorators import staff_member_required
@@ -25,12 +30,14 @@ from vehicles.views import Fleet
 from .admin import decide
 
 
+@extend_schema(responses=OpenApiTypes.ANY)
 @api_view(["GET"])
 @permission_classes([AllowAny])
 def content(r):
     return Response(Content.objects.exclude(kind="Subscriber").values())
 
 
+@extend_schema(request=OpenApiTypes.OBJECT, responses=OpenApiTypes.OBJECT)
 @api_view(["GET", "POST"])
 def inbox(r):
     q = Notice.objects.filter(user=r.user)
@@ -42,6 +49,7 @@ def inbox(r):
     return Response(q.order_by("-id").values()[:50])
 
 
+@extend_schema(request=OpenApiTypes.OBJECT, responses=OpenApiTypes.OBJECT)
 @api_view(["GET", "POST"])
 @permission_classes([IsAdminUser])
 def stats(r):
@@ -71,8 +79,22 @@ def stats(r):
     )
 
 
+def health(request):
+    try:
+        with connection.cursor() as cursor:
+            cursor.execute("SELECT 1")
+            cursor.fetchone()
+    except DatabaseError:
+        return JsonResponse({"status": "unavailable"}, status=503)
+    return JsonResponse({"status": "ok"})
+
+
 @staff_member_required
 def document(request, path):
+    if settings.USE_CLOUDINARY:
+        if not re.fullmatch(r"[0-9a-f]{32}\.(pdf|jpg|jpeg|png|webp)", path):
+            raise Http404
+        return HttpResponseRedirect(default_storage.download("private/" + path))
     response = serve(request, path, document_root=settings.MEDIA_ROOT / "private")
     response["Content-Disposition"] = "attachment"
     response["X-Content-Type-Options"] = "nosniff"
@@ -93,6 +115,7 @@ api = [
     path("stats/", stats),
 ]
 urlpatterns = [
+    path("api/health/", health),
     path("admin/", admin.site.urls),
     path("api/v1/", include(api)),
     path("api/schema/", SpectacularAPIView.as_view(), name="schema"),
@@ -100,6 +123,7 @@ urlpatterns = [
     path(
         "media/private/<path:path>",
         document,
+        name="document",
     ),
 ] + static("/media/photos/", document_root=settings.MEDIA_ROOT / "photos")
 
@@ -108,6 +132,7 @@ from rest_framework.serializers import EmailField
 from rest_framework.throttling import AnonRateThrottle
 
 
+@extend_schema(request=OpenApiTypes.OBJECT, responses=OpenApiTypes.OBJECT)
 @api_view(["POST"])
 @permission_classes([AllowAny])
 @throttle_classes([AnonRateThrottle])

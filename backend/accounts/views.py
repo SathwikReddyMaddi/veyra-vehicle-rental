@@ -1,3 +1,4 @@
+from drf_spectacular.utils import extend_schema, OpenApiTypes
 from django.conf import settings
 from django.contrib.auth import authenticate
 from django.core import signing
@@ -15,7 +16,7 @@ from .models import User
 class Profile(s.ModelSerializer):
     owner = s.SerializerMethodField()
 
-    def get_owner(self, u):
+    def get_owner(self, u) -> bool:
         return u.vehicle_set.exists()
 
     class Meta:
@@ -28,7 +29,10 @@ class Profile(s.ModelSerializer):
 def link(u, kind):
     token = signing.dumps([u.pk, u.get_session_auth_hash()], salt=kind)
     send_mail(
-        "Veyra · " + kind, f"{settings.SITE}/{kind}?token={token}", None, [u.email]
+        "Veyra · " + kind,
+        f"{settings.FRONTEND_URL}/{kind}?token={token}",
+        None,
+        [u.email],
     )
 
 
@@ -39,6 +43,7 @@ def password(d):
     return p
 
 
+@extend_schema(request=OpenApiTypes.OBJECT, responses=OpenApiTypes.OBJECT)
 @api_view(["POST"])
 @permission_classes([AllowAny])
 @throttle_classes([AnonRateThrottle, UserRateThrottle])
@@ -46,7 +51,7 @@ def auth(r, action):
     d = r.data
     email = d.get("email", "").strip().lower()
     if action in ["logout", "refresh"]:
-        if r.headers.get("Origin") not in [None, settings.SITE]:
+        if r.headers.get("Origin") not in [None, *settings.CORS_ALLOWED_ORIGINS]:
             return Response(status=403)
         res = Response({})
         try:
@@ -57,7 +62,7 @@ def auth(r, action):
         except TokenError:
             if action == "refresh":
                 return Response(status=401)
-        res.delete_cookie("veyra")
+        res.delete_cookie("veyra", samesite="Lax" if settings.DEBUG else "None")
         return res
     if action == "forgot":
         u = User.objects.filter(email=email).first()
@@ -102,12 +107,13 @@ def auth(r, action):
         str(token),
         httponly=True,
         secure=not settings.DEBUG,
-        samesite="Lax",
+        samesite="Lax" if settings.DEBUG else "None",
         max_age=86400,
     )
     return res
 
 
+@extend_schema(request=Profile, responses=Profile)
 @api_view(["GET", "PATCH"])
 def me(r):
     u = r.user

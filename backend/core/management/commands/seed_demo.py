@@ -15,13 +15,15 @@ from vehicles.models import Photo, Vehicle
 
 class Command(BaseCommand):
     def handle(self, **kw):
-        if not settings.DEBUG:
+        if not (settings.DEBUG or settings.SEED_DEMO):
             raise CommandError("Local demo only")
         if not settings.DEMO_PASSWORD:
             raise CommandError("Set DEMO_PASSWORD in your local environment.")
         for i, name in enumerate(
             "Admin Arjun Meera Karan Neha Kabir Aditi Tara Vikram Anika".split()
         ):
+            if i == 0 and not settings.DEBUG:
+                continue
             email = (
                 "admin" if i == 0 else f"owner{i}" if i < 7 else f"rider{i-6}"
             ) + "@veyra.test"
@@ -147,9 +149,12 @@ class Command(BaseCommand):
             if not new:
                 continue
             photo = "/" + key + ".webp"
-            if not (
-                settings.BASE_DIR.parent / "frontend" / "public" / photo[1:]
-            ).exists():
+            if (
+                not settings.DEBUG
+                or not (
+                    settings.BASE_DIR.parent / "frontend" / "public" / photo[1:]
+                ).exists()
+            ):
                 photo = urls[key]
             Photo.objects.create(vehicle=v, url=photo)
             a = timezone.now() - timedelta(days=i + 3)
